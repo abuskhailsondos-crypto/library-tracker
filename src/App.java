@@ -59,6 +59,7 @@ public class App {
         }
         for (int i = 0; i < books.size(); i++) {
             System.out.println((i + 1) + ". " + books.get(i));
+            System.out.println("Total: " + books.size() + " books");
         }
     }
 
@@ -90,6 +91,7 @@ public class App {
         if (removed) {
             repo.save(books);
             System.out.println("Book removed.");
+            System.out.println("Books left: " + books.size());
         } else {
             System.out.println("Book not found.");
         }
