@@ -14,3 +14,7 @@ java -cp out App
 ## Features
 - Add and list books (Student A)
 - Search and remove books (Student B)
+
+
+## Workflow
+We use GitHub Flow: issue, branch, pull request, review, merge.
