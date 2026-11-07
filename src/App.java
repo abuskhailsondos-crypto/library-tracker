@@ -30,8 +30,9 @@ public class App {
         }
     }
 
-    static void printBanner() {
-        System.out.println("=== Library Tracker ===");
+        static void printBanner() {
+        System.out.println("*** Welcome to Library Tracker ***");
+        System.out.println("Your personal book manager");
     }
 
     static void addBook(Scanner in) {
