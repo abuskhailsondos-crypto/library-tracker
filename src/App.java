@@ -11,12 +11,14 @@ public class App {
             System.out.println();
             System.out.println("1) Add book");
             System.out.println("2) List books");
+            System.out.println("3) Search books");
             System.out.println("0) Exit");
             System.out.print("Choose: ");
             String choice = in.nextLine().trim();
             switch (choice) {
                 case "1" -> addBook(in);
                 case "2" -> listBooks();
+                case "3" -> searchBooks(in);
                 case "0" -> {
                     System.out.println("Bye!");
                     return;
@@ -46,6 +48,8 @@ public class App {
     }
 
     static void listBooks() {
+
+        
         List<Book> books = repo.load();
         if (books.isEmpty()) {
             System.out.println("No books yet.");
@@ -53,6 +57,22 @@ public class App {
         }
         for (int i = 0; i < books.size(); i++) {
             System.out.println((i + 1) + ". " + books.get(i));
+        }
+    }
+
+        static void searchBooks(Scanner in) {
+        System.out.print("Search title: ");
+        String keyword = in.nextLine().trim().toLowerCase();
+        List<Book> books = repo.load();
+        int found = 0;
+        for (Book book : books) {
+            if (book.getTitle().toLowerCase().contains(keyword)) {
+                System.out.println("- " + book);
+                found++;
+            }
+        }
+        if (found == 0) {
+            System.out.println("No books found.");
         }
     }
 }
