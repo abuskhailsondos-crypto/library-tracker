@@ -12,6 +12,7 @@ public class App {
             System.out.println("1) Add book");
             System.out.println("2) List books");
             System.out.println("3) Search books");
+            System.out.println("4) Remove book");
             System.out.println("0) Exit");
             System.out.print("Choose: ");
             String choice = in.nextLine().trim();
@@ -19,6 +20,7 @@ public class App {
                 case "1" -> addBook(in);
                 case "2" -> listBooks();
                 case "3" -> searchBooks(in);
+                case "4" -> removeBook(in);
                 case "0" -> {
                     System.out.println("Bye!");
                     return;
@@ -73,6 +75,19 @@ public class App {
         }
         if (found == 0) {
             System.out.println("No books found.");
+        }
+    }
+
+        static void removeBook(Scanner in) {
+        System.out.print("Title to remove: ");
+        String title = in.nextLine().trim();
+        List<Book> books = repo.load();
+        boolean removed = books.removeIf(book -> book.getTitle().equalsIgnoreCase(title));
+        if (removed) {
+            repo.save(books);
+            System.out.println("Book removed.");
+        } else {
+            System.out.println("Book not found.");
         }
     }
 }
