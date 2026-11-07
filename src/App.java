@@ -65,6 +65,10 @@ public class App {
         static void searchBooks(Scanner in) {
         System.out.print("Search title: ");
         String keyword = in.nextLine().trim().toLowerCase();
+                if (keyword.isEmpty()) {
+            System.out.println("Please enter a title to search.");
+            return;
+        }
         List<Book> books = repo.load();
         int found = 0;
         for (Book book : books) {
