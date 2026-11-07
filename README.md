@@ -6,3 +6,11 @@ Made for the Software Engineering course to practice GitHub Flow.
 ## Team
 - Student A: Sondos Abu Skhail
 - Student B: SondosSkhail (second account)
+
+## How to run
+javac -d out src/*.java
+java -cp out App
+
+## Features
+- Add and list books (Student A)
+- Search and remove books (Student B)
