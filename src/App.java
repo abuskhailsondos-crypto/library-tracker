@@ -35,8 +35,8 @@ public class App {
         String title = in.nextLine().trim();
         System.out.print("Author: ");
         String author = in.nextLine().trim();
-        if (title.isEmpty()) {
-            System.out.println("Title cannot be empty");
+               if (title.isEmpty() || author.isEmpty()) {
+            System.out.println("Title and author cannot be empty");
             return;
         }
         List<Book> books = repo.load();
