@@ -29,10 +29,9 @@ public class App {
             }
         }
     }
-
-        static void printBanner() {
-        System.out.println("*** Welcome to Library Tracker ***");
-        System.out.println("Your personal book manager");
+    static void printBanner() {
+        System.out.println("*** Welcome to Library Tracker v1.0 ***");
+        System.out.println("Your personal book manager - manage your books easily");
     }
 
     static void addBook(Scanner in) {
