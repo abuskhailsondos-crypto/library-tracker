@@ -18,3 +18,7 @@ java -cp out App
 
 ## Workflow
 We use GitHub Flow: issue, branch, pull request, review, merge.
+
+
+## Contact
+For questions, open an issue on GitHub.
