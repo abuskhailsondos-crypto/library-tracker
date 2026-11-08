@@ -22,5 +22,6 @@ We use GitHub Flow: issue, branch, pull request, review, merge.
 
 ## Contact
 For questions, open an issue on GitHub.
+Maintainers: Student A and Student B.
 
 See CONTRIBUTING.md for how to contribute.
