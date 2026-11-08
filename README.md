@@ -22,3 +22,5 @@ We use GitHub Flow: issue, branch, pull request, review, merge.
 
 ## Contact
 For questions, open an issue on GitHub.
+
+See CONTRIBUTING.md for how to contribute.
